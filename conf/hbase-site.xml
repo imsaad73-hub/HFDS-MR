@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!-- HFDS-MR: $HBASE_HOME/conf/hbase-site.xml  (Layer 3: entity-risk table; NOT exercised by the local smoke test) -->
+<configuration>
+  <property><name>hbase.cluster.distributed</name><value>true</value></property>
+  <property><name>hbase.rootdir</name><value>hdfs://NAMENODE_HOST:9000/hbase</value></property>
+  <property><name>hbase.zookeeper.quorum</name><value>NAMENODE_HOST</value></property>
+</configuration>

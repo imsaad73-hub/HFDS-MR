@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- HFDS-MR: $HADOOP_HOME/etc/hadoop/core-site.xml (replace NAMENODE_HOST by the management node name) -->
+<configuration>
+  <property><name>fs.defaultFS</name><value>hdfs://NAMENODE_HOST:9000</value></property>
+  <property><name>io.file.buffer.size</name><value>131072</value></property>
+</configuration>

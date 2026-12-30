@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "HFDS-MR: Hadoop MapReduce reference implementation for scalable financial transaction fraud detection"
+version: 1.1.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/imsaad73-hub/HFDS-MR"
+authors:
+  - family-names: Al-Rousan
+    given-names: Thamer
+    affiliation: "Faculty of Information Technology, Isra University, Amman, Jordan"
+  - family-names: Almourish
+    given-names: Mohammed Hashem
+    affiliation: "Department of Computer Science, Isra University, Amman, Jordan; Faculty of Engineering and Information Technology, Taiz University, Taiz, Yemen"
+  - family-names: Alhejoj
+    given-names: Ali N.
+    affiliation: "Department of Computer Science, Isra University, Amman, Jordan"
+  - family-names: Darwish
+    given-names: Ibrahim M.
+    email: ibrahim.darwish@iu.edu.jo
+    affiliation: "Department of Computer Science, Isra University, Amman, Jordan"
+  - family-names: Mamdouh
+    given-names: Loay
+    affiliation: "Department of Computer Science, Faculty of Computers and Artificial Intelligence, Hurghada University, Hurghada, Egypt"
+keywords: [fraud detection, Hadoop, MapReduce, gradient boosting, class imbalance, probability calibration, big data]

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!-- HFDS-MR: $HADOOP_HOME/etc/hadoop/hdfs-site.xml  (Table C2: replication 3, 128 MB blocks, 4 data disks per worker) -->
+<configuration>
+  <property><name>dfs.replication</name><value>3</value></property>
+  <property><name>dfs.blocksize</name><value>134217728</value></property>
+  <property><name>dfs.namenode.name.dir</name><value>file:///data1/hdfs/nn</value></property>
+  <property><name>dfs.datanode.data.dir</name>
+    <value>file:///data1/hdfs/dn,file:///data2/hdfs/dn,file:///data3/hdfs/dn,file:///data4/hdfs/dn</value></property>
+</configuration>

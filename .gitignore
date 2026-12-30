@@ -1,0 +1,21 @@
+# Raw datasets are never committed: IEEE-CIS competition data may not be redistributed, and PaySim exceeds GitHub's
+# 100 MB file limit. scripts/02_download_data.sh fetches both from Kaggle.
+hfds_data/
+*.zip
+paysim*.csv
+train_transaction.csv
+train_identity.csv
+
+# bulky run intermediates (emulated HDFS, exports, per-transaction scores, models)
+work/hdfs/
+work/export/
+work/scores/
+work/runs/
+work/headers/
+
+# keep: work/results/**/summary_metrics.csv, per_seed_metrics.csv, significance_tests.csv, work/paper_numbers.md
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

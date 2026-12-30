@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!-- HFDS-MR: $HADOOP_HOME/etc/hadoop/capacity-scheduler.xml -- two queues: default (40 %) and fraud (60 %).
+     The orchestrator submits every job to queue "fraud" (HadoopBackend(queue="fraud")). -->
+<configuration>
+  <property><name>yarn.scheduler.capacity.root.queues</name><value>default,fraud</value></property>
+  <property><name>yarn.scheduler.capacity.root.default.capacity</name><value>40</value></property>
+  <property><name>yarn.scheduler.capacity.root.fraud.capacity</name><value>60</value></property>
+  <property><name>yarn.scheduler.capacity.root.fraud.maximum-capacity</name><value>100</value></property>
+  <property><name>yarn.scheduler.capacity.resource-calculator</name>
+    <value>org.apache.hadoop.yarn.util.resource.DominantResourceCalculator</value></property>
+</configuration>

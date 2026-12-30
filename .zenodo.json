@@ -1,0 +1,15 @@
+{
+  "title": "HFDS-MR: Hadoop MapReduce reference implementation for scalable financial transaction fraud detection",
+  "upload_type": "software",
+  "description": "Hadoop Streaming implementation (Python 3) of HFDS-MR: leakage-free sliding-window behavioural features keyed by entity and hourly bucket, partition-local SMOTE, histogram-based distributed gradient-boosted trees and random forests, Platt calibration, four-tier risk scoring, single-node baselines (including the same-features control SN-LGBM+F) and the evaluation scripts used for the manuscript 'Scalable Detection of Financial Transaction Fraud Using Hadoop MapReduce and Distributed Risk Scoring'. The datasets (PaySim, IEEE-CIS) are not redistributed; scripts/02_download_data.sh fetches them from Kaggle.",
+  "creators": [
+    {"name": "Al-Rousan, Thamer", "affiliation": "Isra University"},
+    {"name": "Almourish, Mohammed Hashem", "affiliation": "Isra University; Taiz University"},
+    {"name": "Alhejoj, Ali N.", "affiliation": "Isra University"},
+    {"name": "Darwish, Ibrahim M.", "affiliation": "Isra University"},
+    {"name": "Mamdouh, Loay", "affiliation": "Hurghada University"}
+  ],
+  "license": "MIT",
+  "keywords": ["fraud detection", "Hadoop", "MapReduce", "gradient boosting", "class imbalance", "probability calibration", "big data"],
+  "access_right": "open"
+}
